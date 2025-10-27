@@ -1,0 +1,32 @@
+{
+  "media": [
+    
+  ],
+  "label_values": [
+    {
+      "label": "Locations of interest",
+      "vec": [
+        {
+          "value": "An Nhon, B\u00c3\u00acnh \u00c4\u0090\u00e1\u00bb\u008bnh Province"
+        },
+        {
+          "value": "Ho\u00c3\u00a0i \u00c3\u0082n, B\u00c3\u00acnh \u00c4\u0090\u00e1\u00bb\u008bnh Province"
+        },
+        {
+          "value": "Vinh Thanh (1), B\u00c3\u00acnh \u00c4\u0090\u00e1\u00bb\u008bnh Province"
+        },
+        {
+          "value": "Quy Nhon, B\u00c3\u00acnh \u00c4\u0090\u00e1\u00bb\u008bnh Province"
+        },
+        {
+          "value": "B\u00c3\u00acnh \u00c4\u0090\u00e1\u00bb\u008bnh Province"
+        }
+      ]
+    },
+    {
+      "label": "Usage explanation",
+      "value": "Locations of interest are used to personalize your experience on Instagram and show you more relevant ads. Learn more about how Instagram uses location in Privacy Center."
+    }
+  ],
+  "fbid": "17841401983682809"
+}

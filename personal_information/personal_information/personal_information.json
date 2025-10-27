@@ -1,0 +1,79 @@
+{
+  "profile_user": [
+    {
+      "title": "User Information",
+      "media_map_data": {
+        "Profile Photo": {
+          "uri": "media/other/178962001711336077.jpg",
+          "creation_timestamp": 1760261798,
+          "media_metadata": {
+            "camera_metadata": {
+              "has_camera_metadata": false
+            }
+          },
+          "title": "",
+          "cross_post_source": {
+            "source_app": "FB"
+          }
+        }
+      },
+      "string_map_data": {
+        "Email": {
+          "href": "",
+          "value": "thanhren961@gmail.com",
+          "timestamp": 0
+        },
+        "Phone Number": {
+          "href": "",
+          "value": "+84348358609",
+          "timestamp": 0
+        },
+        "Phone Confirmed": {
+          "href": "",
+          "value": "True",
+          "timestamp": 0
+        },
+        "Phone Confirmation Method": {
+          "href": "",
+          "value": "Unknown",
+          "timestamp": 0
+        },
+        "Username": {
+          "href": "",
+          "value": "thanhren",
+          "timestamp": 0
+        },
+        "Name": {
+          "href": "",
+          "value": "Nguy\u00e1\u00bb\u0085n Th\u00e1\u00ba\u00a1nh",
+          "timestamp": 0
+        },
+        "Bio": {
+          "href": "",
+          "value": "You only live once",
+          "timestamp": 0
+        },
+        "Gender": {
+          "href": "",
+          "value": "male",
+          "timestamp": 0
+        },
+        "Date of birth": {
+          "href": "",
+          "value": "1995-12-15",
+          "timestamp": 0
+        },
+        "Private Account": {
+          "href": "",
+          "value": "False",
+          "timestamp": 0
+        },
+        "Emoji Pong High Score": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}

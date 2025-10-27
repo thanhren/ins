@@ -1,0 +1,150 @@
+{
+  "organic_insights_posts": [
+    {
+      "title": "",
+      "media_map_data": {
+        "Media Thumbnail": {
+          "uri": "media/posts/202510/18066484400345457.jpg",
+          "creation_timestamp": 1760594641,
+          "media_metadata": {
+            "photo_metadata": {
+              "exif_data": [
+                {
+                  "device_id": "android-bef81e0a793b855f",
+                  "source_type": "4"
+                }
+              ]
+            },
+            "camera_metadata": {
+              "has_camera_metadata": false
+            }
+          },
+          "title": "",
+          "cross_post_source": {
+            "source_app": "FB"
+          }
+        }
+      },
+      "string_map_data": {
+        "Creation Timestamp": {
+          "href": "",
+          "value": "",
+          "timestamp": 1760594641
+        },
+        "Profile visits": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Impressions": {
+          "href": "",
+          "value": "3",
+          "timestamp": 0
+        },
+        "Follows": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Accounts reached": {
+          "href": "",
+          "value": "3",
+          "timestamp": 0
+        },
+        "Saves": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Likes": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Comments": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Shares": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        }
+      }
+    },
+    {
+      "title": "",
+      "media_map_data": {
+        "Media Thumbnail": {
+          "uri": "media/posts/202510/18047366435355866.jpg",
+          "creation_timestamp": 1760594628,
+          "media_metadata": {
+            "photo_metadata": {
+              "exif_data": [
+                {
+                  "device_id": "android-bef81e0a793b855f",
+                  "source_type": "4"
+                }
+              ]
+            },
+            "camera_metadata": {
+              "has_camera_metadata": false
+            }
+          },
+          "title": "",
+          "cross_post_source": {
+            "source_app": "FB"
+          }
+        }
+      },
+      "string_map_data": {
+        "Creation Timestamp": {
+          "href": "",
+          "value": "",
+          "timestamp": 1760594628
+        },
+        "Profile visits": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Impressions": {
+          "href": "",
+          "value": "6",
+          "timestamp": 0
+        },
+        "Follows": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Accounts reached": {
+          "href": "",
+          "value": "6",
+          "timestamp": 0
+        },
+        "Saves": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Likes": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Comments": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        },
+        "Shares": {
+          "href": "",
+          "value": "0",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}

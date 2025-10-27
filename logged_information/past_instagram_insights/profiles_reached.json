@@ -1,0 +1,57 @@
+{
+  "organic_insights_reach": [
+    {
+      "title": "",
+      "media_map_data": {
+        
+      },
+      "string_map_data": {
+        "Date Range": {
+          "href": "",
+          "value": "Jul 24 - Oct 21",
+          "timestamp": 0
+        },
+        "Accounts Reached": {
+          "href": "",
+          "value": "7",
+          "timestamp": 0
+        },
+        "Accounts Reached Delta": {
+          "href": "",
+          "value": "-- vs Apr 25 - Jul 23",
+          "timestamp": 0
+        },
+        "Followers": {
+          "href": "",
+          "value": "100%",
+          "timestamp": 0
+        },
+        "Non-Followers": {
+          "href": "",
+          "value": "0%",
+          "timestamp": 0
+        },
+        "Impressions": {
+          "href": "",
+          "value": "10",
+          "timestamp": 0
+        },
+        "Impressions Delta": {
+          "href": "",
+          "value": "--",
+          "timestamp": 0
+        },
+        "Profile visits": {
+          "href": "",
+          "value": "4",
+          "timestamp": 0
+        },
+        "Profile Visits Delta": {
+          "href": "",
+          "value": "-63.7%",
+          "timestamp": 0
+        }
+      }
+    }
+  ]
+}
